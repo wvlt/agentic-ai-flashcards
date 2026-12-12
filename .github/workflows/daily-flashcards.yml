@@ -26,7 +26,7 @@ jobs:
           path: course
           persist-credentials: false
 
-      - name: Publish today's lesson
+      - name: Publish today's lesson and diagram SVG
         working-directory: dest
         env:
           GIT_AUTHOR_NAME: wvlt

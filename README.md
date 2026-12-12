@@ -2,8 +2,8 @@
 
 Daily reading cards for the [Agentic AI Hello World](https://github.com/wvlt/agentic-ai-hello-world) course.
 
-No build. Open the latest folder in [`days/`](days/) and read **`01-core.md`**. That is the lesson.
+No build. Open the latest folder in [`days/`](days/) and read **`01-core.md`**. The diagram is **`01-core.svg`** beside it, and the note shows that picture at the top. Read the picture first, then the words.
 
-Any other file in that folder is an extra drill on the **same** lesson (another example, a failure, a check-yourself). They are not the next lesson. The path moves forward one chunk per calendar day.
+Any other file in that folder is an extra drill on the **same** lesson (another example, a failure, a check-yourself). Each drill has its own diagram. They are not the next lesson. The path moves forward one chunk per calendar day.
 
-The course repo generates these cards. This repo only stores them.
+The course repo generates these cards. This repo only stores them. The daily job publishes the next day's markdown and diagram SVG together at 08:00 Asia/Singapore.

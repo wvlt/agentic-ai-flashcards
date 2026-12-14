@@ -2,9 +2,18 @@ name: Daily flashcards
 
 on:
   schedule:
-    # 08:00 in Asia/Singapore (UTC+8)
-    - cron: "0 0 * * *"
+    # Minute 47 and 17, not :00. GitHub drops the top of the hour, and midnight UTC is the busiest minute on the service.
+    - cron: "47 7 * * *"
+      timezone: Asia/Singapore
+    - cron: "17 9 * * *"
+      timezone: Asia/Singapore
+    - cron: "17 12 * * *"
+      timezone: Asia/Singapore
   workflow_dispatch:
+
+concurrency:
+  group: daily-flashcards
+  cancel-in-progress: false
 
 permissions:
   contents: write

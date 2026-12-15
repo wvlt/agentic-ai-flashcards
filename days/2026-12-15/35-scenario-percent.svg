@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect width="960" height="8" fill="#FF3621"/>
+  <text x="48" y="40" font-size="13" font-weight="bold" fill="#FF3621">Video 2  |  scenario: percent</text>
+  <text x="912" y="40" text-anchor="end" font-size="13" fill="#6B7280">Messages and roles</text>
+  <text x="48" y="78" text-anchor="start" font-size="28" fill="#111827" font-weight="bold">system, user, assistant</text>
+  <rect x="70" y="176" width="820" height="280" rx="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.5"/>
+<text x="480" y="230" text-anchor="middle" font-size="14" fill="#8B5CF6" font-weight="bold">Apply today's idea</text>
+<text x="110" y="290" text-anchor="start" font-size="22" fill="#111827" font-weight="bold">Apply system, user, assistant to this situation.</text>
+<text x="110" y="324" text-anchor="start" font-size="22" fill="#111827" font-weight="bold">Customer 42 (Alice) has an order total of 250. The</text>
+<text x="110" y="358" text-anchor="start" font-size="22" fill="#111827" font-weight="bold">user asks for 15 percent of that total. 15 percent</text>
+<text x="110" y="392" text-anchor="start" font-size="22" fill="#111827" font-weight="bold">of 250 is 37.50.</text>
+  <line x1="48" y1="470" x2="912" y2="470" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="480" y="492" text-anchor="middle" font-size="14" fill="#374151">Every message has a role. system is your rules, user is the human, assistant is the</text>
+<text x="480" y="510" text-anchor="middle" font-size="14" fill="#374151">model.</text>
+</svg>

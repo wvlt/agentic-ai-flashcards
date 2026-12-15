@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect width="960" height="8" fill="#FF3621"/>
+  <text x="48" y="40" font-size="13" font-weight="bold" fill="#FF3621">Video 2  |  core</text>
+  <text x="912" y="40" text-anchor="end" font-size="13" fill="#6B7280">Messages and roles</text>
+  <text x="48" y="78" text-anchor="start" font-size="28" fill="#111827" font-weight="bold">Few-shot examples</text>
+  <rect x="160" y="186" width="640" height="52" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2.5"/>
+<text x="480" y="222" text-anchor="middle" font-size="18" fill="#111827" font-weight="bold">example user</text>
+<line x1="480" y1="238" x2="480" y2="252" stroke="#374151" stroke-width="2.5"/>
+<rect x="160" y="252" width="640" height="52" rx="12" fill="#FFF1EE" stroke="#FF3621" stroke-width="2.5"/>
+<text x="480" y="288" text-anchor="middle" font-size="18" fill="#111827" font-weight="bold">example assistant</text>
+<line x1="480" y1="304" x2="480" y2="318" stroke="#374151" stroke-width="2.5"/>
+<rect x="160" y="318" width="640" height="52" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2.5"/>
+<text x="480" y="354" text-anchor="middle" font-size="18" fill="#111827" font-weight="bold">real user</text>
+<line x1="480" y1="370" x2="480" y2="384" stroke="#374151" stroke-width="2.5"/>
+<rect x="160" y="384" width="640" height="52" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="480" y="420" text-anchor="middle" font-size="18" fill="#111827" font-weight="bold">assistant waits</text>
+  <line x1="48" y1="470" x2="912" y2="470" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#374151">You can teach a format by writing example user and assistant pairs yourself.</text>
+</svg>

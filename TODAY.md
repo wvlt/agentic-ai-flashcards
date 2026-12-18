@@ -1,13 +1,13 @@
-# Today (2026-12-17)
+# Today (2026-12-18)
 
-**Learn** · lesson 6 of 29
+**Learn** · lesson 7 of 29
 
-![Prompt injection, the preview](days/2026-12-17/01-core.svg)
+![choices and the message](days/2026-12-18/01-core.svg)
 
-[Prompt injection, the preview](days/2026-12-17/01-core.md)
+[choices and the message](days/2026-12-18/01-core.md)
 
-Video 2 - Messages and roles
+Video 3 - Reading the reply
 
-A user (or a document) can try to override your system instructions.
+The text you want is usually choices[0].message. choices is a list because the API can hold more than one answer.
 
-Read the diagram first, then the note. Extra files in `days/2026-12-17/` are more ways to look at this same lesson (8 drills), each with its own diagram. Tomorrow moves to the next chunk.
+Read the diagram first, then the note. Extra files in `days/2026-12-18/` are more ways to look at this same lesson (2 drills), each with its own diagram. Tomorrow moves to the next chunk.

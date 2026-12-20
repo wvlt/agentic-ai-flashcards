@@ -1,13 +1,13 @@
-# Today (2026-12-19)
+# Today (2026-12-20)
 
-**Learn** · lesson 8 of 29
+**Learn** · lesson 9 of 29
 
-![finish_reason](days/2026-12-19/01-core.svg)
+![Tokens, usage, and temperature](days/2026-12-20/01-core.svg)
 
-[finish_reason](days/2026-12-19/01-core.md)
+[Tokens, usage, and temperature](days/2026-12-20/01-core.md)
 
 Video 3 - Reading the reply
 
-finish_reason says why the model stopped: stop, length, or tool_calls.
+Tokens are the chunks you pay for. Temperature is how randomly the model picks the next chunk.
 
-Read the diagram first, then the note. Extra files in `days/2026-12-19/` are more ways to look at this same lesson (21 drills), each with its own diagram. Tomorrow moves to the next chunk.
+Read the diagram first, then the note. No extra drills today. Tomorrow moves to the next chunk.

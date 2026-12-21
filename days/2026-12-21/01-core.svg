@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect width="960" height="8" fill="#FF3621"/>
+  <text x="48" y="40" font-size="13" font-weight="bold" fill="#FF3621">Video 4  |  core</text>
+  <text x="912" y="40" text-anchor="end" font-size="13" fill="#6B7280">LLMs have no memory</text>
+  <text x="48" y="78" text-anchor="start" font-size="28" fill="#111827" font-weight="bold">The model is stateless</text>
+  <rect x="300" y="164" width="360" height="44" rx="22" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="2.5"/>
+<text x="480" y="192" text-anchor="middle" font-size="16" fill="#111827" font-weight="bold">Nothing is kept between calls</text>
+<rect x="48" y="230" width="420" height="210" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2.5"/>
+<text x="258" y="274" text-anchor="middle" font-size="18" fill="#1D4ED8" font-weight="bold">Call 1</text>
+<text x="72" y="320" text-anchor="start" font-size="16" fill="#111827">the messages you sent</text>
+<rect x="492" y="230" width="420" height="210" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2.5"/>
+<text x="702" y="274" text-anchor="middle" font-size="18" fill="#047857" font-weight="bold">Call 2</text>
+<text x="516" y="320" text-anchor="start" font-size="16" fill="#111827">those, plus the new one</text>
+  <line x1="48" y1="470" x2="912" y2="470" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#374151">Each API call starts from zero. If you do not send it, the model does not know it.</text>
+</svg>

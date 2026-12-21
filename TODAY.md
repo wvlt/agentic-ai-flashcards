@@ -1,13 +1,13 @@
-# Today (2026-12-20)
+# Today (2026-12-21)
 
-**Learn** · lesson 9 of 29
+**Learn** · lesson 10 of 29
 
-![Tokens, usage, and temperature](days/2026-12-20/01-core.svg)
+![The model is stateless](days/2026-12-21/01-core.svg)
 
-[Tokens, usage, and temperature](days/2026-12-20/01-core.md)
+[The model is stateless](days/2026-12-21/01-core.md)
 
-Video 3 - Reading the reply
+Video 4 - LLMs have no memory
 
-Tokens are the chunks you pay for. Temperature is how randomly the model picks the next chunk.
+Each API call starts from zero. If you do not send it, the model does not know it.
 
-Read the diagram first, then the note. No extra drills today. Tomorrow moves to the next chunk.
+Read the diagram first, then the note. Extra files in `days/2026-12-21/` are more ways to look at this same lesson (10 drills), each with its own diagram. Tomorrow moves to the next chunk.

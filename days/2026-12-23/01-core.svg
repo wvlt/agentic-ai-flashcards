@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect width="960" height="8" fill="#FF3621"/>
+  <text x="48" y="40" font-size="13" font-weight="bold" fill="#FF3621">Video 5  |  core</text>
+  <text x="912" y="40" text-anchor="end" font-size="13" fill="#6B7280">Answers code can use</text>
+  <text x="48" y="78" text-anchor="start" font-size="28" fill="#111827" font-weight="bold">Ask for JSON</text>
+  <rect x="36" y="196" width="274" height="150" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2.5"/>
+<text x="173" y="271" text-anchor="middle" font-size="15" fill="#111827" font-weight="bold">Model text</text>
+<line x1="314" y1="271" x2="338" y2="271" stroke="#374151" stroke-width="2.5"/>
+<text x="326" y="261" text-anchor="middle" font-size="13" fill="#111827" font-weight="bold">-&gt;</text>
+<rect x="342" y="196" width="274" height="150" rx="14" fill="#FFF1EE" stroke="#FF3621" stroke-width="2.5"/>
+<text x="479" y="271" text-anchor="middle" font-size="15" fill="#111827" font-weight="bold">json.loads</text>
+<line x1="620" y1="271" x2="644" y2="271" stroke="#374151" stroke-width="2.5"/>
+<text x="632" y="261" text-anchor="middle" font-size="13" fill="#111827" font-weight="bold">-&gt;</text>
+<rect x="648" y="196" width="274" height="150" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2.5"/>
+<text x="785" y="271" text-anchor="middle" font-size="15" fill="#111827" font-weight="bold">dict</text>
+  <line x1="48" y1="470" x2="912" y2="470" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#374151">Free text is for humans. JSON is for your code. Ask for a shape, then json.loads it.</text>
+</svg>

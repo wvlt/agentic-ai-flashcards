@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect width="960" height="8" fill="#FF3621"/>
+  <text x="48" y="40" font-size="13" font-weight="bold" fill="#FF3621">Video 6  |  check yourself 2</text>
+  <text x="912" y="40" text-anchor="end" font-size="13" fill="#6B7280">Giving the model hands</text>
+  <text x="48" y="78" text-anchor="start" font-size="28" fill="#111827" font-weight="bold">Names and descriptions</text>
+  <rect x="70" y="170" width="820" height="130" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="94" y="204" text-anchor="start" font-size="13" fill="#92400E" font-weight="bold">Question</text>
+<text x="94" y="236" text-anchor="start" font-size="18" fill="#111827">If the tool returns a wrong number, will the model usually notice?</text>
+<rect x="70" y="320" width="820" height="140" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2.5"/>
+<text x="94" y="354" text-anchor="start" font-size="13" fill="#1D4ED8" font-weight="bold">Answer</text>
+<text x="94" y="388" text-anchor="start" font-size="18" fill="#111827">Sometimes it doubts, then it guesses. Do not rely on that. Fix the</text>
+<text x="94" y="412" text-anchor="start" font-size="18" fill="#111827">tool.</text>
+  <line x1="48" y1="470" x2="912" y2="470" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="480" y="492" text-anchor="middle" font-size="14" fill="#374151">The model never sees your function body. It only sees the name, description, and</text>
+<text x="480" y="510" text-anchor="middle" font-size="14" fill="#374151">parameter schema.</text>
+</svg>

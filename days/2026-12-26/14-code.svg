@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect width="960" height="8" fill="#FF3621"/>
+  <text x="48" y="40" font-size="13" font-weight="bold" fill="#FF3621">Video 6  |  code shape</text>
+  <text x="912" y="40" text-anchor="end" font-size="13" fill="#6B7280">Giving the model hands</text>
+  <text x="48" y="78" text-anchor="start" font-size="28" fill="#111827" font-weight="bold">Names and descriptions</text>
+  <rect x="70" y="188" width="820" height="166" rx="16" fill="#111827" stroke="#111827" stroke-width="2.5"/>
+<text x="94" y="220" text-anchor="start" font-size="13" fill="#A7F3D0">multiply_tool = {&quot;type&quot;: &quot;function&quot;, &quot;function&quot;: {</text>
+<text x="94" y="242" text-anchor="start" font-size="13" fill="#A7F3D0">  &quot;name&quot;: &quot;multiply&quot;,</text>
+<text x="94" y="264" text-anchor="start" font-size="13" fill="#A7F3D0">  &quot;description&quot;: &quot;Multiply two numbers exactly. Use this for any multiplication.&quot;,</text>
+<text x="94" y="286" text-anchor="start" font-size="13" fill="#A7F3D0">  &quot;parameters&quot;: {&quot;type&quot;: &quot;object&quot;, &quot;properties&quot;: {&quot;a&quot;: {&quot;type&quot;: &quot;number&quot;}, &quot;b&quot;: {&quot;type&quot;: &quot;number&quot;...</text>
+<text x="94" y="308" text-anchor="start" font-size="13" fill="#A7F3D0">}}</text>
+  <line x1="48" y1="470" x2="912" y2="470" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="480" y="492" text-anchor="middle" font-size="14" fill="#374151">The model never sees your function body. It only sees the name, description, and</text>
+<text x="480" y="510" text-anchor="middle" font-size="14" fill="#374151">parameter schema.</text>
+</svg>

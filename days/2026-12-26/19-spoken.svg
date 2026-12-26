@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect width="960" height="8" fill="#FF3621"/>
+  <text x="48" y="40" font-size="13" font-weight="bold" fill="#FF3621">Video 6  |  say it out loud</text>
+  <text x="912" y="40" text-anchor="end" font-size="13" fill="#6B7280">Giving the model hands</text>
+  <text x="48" y="78" text-anchor="start" font-size="28" fill="#111827" font-weight="bold">Names and descriptions</text>
+  <rect x="70" y="176" width="820" height="280" rx="20" fill="#FFFBEB" stroke="#D97706" stroke-width="2.5"/>
+<text x="480" y="230" text-anchor="middle" font-size="14" fill="#D97706" font-weight="bold">SAY IT OUT LOUD</text>
+<text x="110" y="290" text-anchor="start" font-size="22" fill="#111827" font-weight="bold">The model never sees your function body. It only</text>
+<text x="110" y="324" text-anchor="start" font-size="22" fill="#111827" font-weight="bold">sees the name, description, and parameter schema.</text>
+<text x="110" y="358" text-anchor="start" font-size="22" fill="#111827" font-weight="bold">The picture to keep: A menu that says 'food' under</text>
+<text x="110" y="392" text-anchor="start" font-size="22" fill="#111827" font-weight="bold">every item. Guests will point at random.</text>
+  <line x1="48" y1="470" x2="912" y2="470" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="480" y="492" text-anchor="middle" font-size="14" fill="#374151">The model never sees your function body. It only sees the name, description, and</text>
+<text x="480" y="510" text-anchor="middle" font-size="14" fill="#374151">parameter schema.</text>
+</svg>

@@ -1,13 +1,13 @@
-# Today (2026-12-26)
+# Today (2026-12-27)
 
-**Learn** · lesson 15 of 29
+**Learn** · lesson 16 of 29
 
-![Names and descriptions](days/2026-12-26/01-core.svg)
+![The four rules](days/2026-12-27/01-core.svg)
 
-[Names and descriptions](days/2026-12-26/01-core.md)
+[The four rules](days/2026-12-27/01-core.md)
 
-Video 6 - Giving the model hands
+Video 7 - The golden rules of tools
 
-The model never sees your function body. It only sees the name, description, and parameter schema.
+Request before result, match the tool_call_id, results are strings, answer every call.
 
-Read the diagram first, then the note. Extra files in `days/2026-12-26/` are more ways to look at this same lesson (28 drills), each with its own diagram. Tomorrow moves to the next chunk.
+Read the diagram first, then the note. Extra files in `days/2026-12-27/` are more ways to look at this same lesson (4 drills), each with its own diagram. Tomorrow moves to the next chunk.

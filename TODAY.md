@@ -1,13 +1,13 @@
-# Today (2026-12-27)
+# Today (2026-12-28)
 
-**Learn** · lesson 16 of 29
+**Learn** · lesson 17 of 29
 
-![The four rules](days/2026-12-27/01-core.svg)
+![Narrow tools, not dumps](days/2026-12-28/01-core.svg)
 
-[The four rules](days/2026-12-27/01-core.md)
+[Narrow tools, not dumps](days/2026-12-28/01-core.md)
 
 Video 7 - The golden rules of tools
 
-Request before result, match the tool_call_id, results are strings, answer every call.
+Do the filtering and the maths in Python. Put a small result in the context window, not the raw table.
 
-Read the diagram first, then the note. Extra files in `days/2026-12-27/` are more ways to look at this same lesson (4 drills), each with its own diagram. Tomorrow moves to the next chunk.
+Read the diagram first, then the note. Extra files in `days/2026-12-28/` are more ways to look at this same lesson (1 drills), each with its own diagram. Tomorrow moves to the next chunk.

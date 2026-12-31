@@ -1,13 +1,13 @@
-# Today (2026-12-30)
+# Today (2026-12-31)
 
-**Learn** · lesson 19 of 29
+**Learn** · lesson 20 of 29
 
-![max_steps and routing](days/2026-12-30/01-core.svg)
+![Errors as results](days/2026-12-31/01-core.svg)
 
-[max_steps and routing](days/2026-12-30/01-core.md)
+[Errors as results](days/2026-12-31/01-core.md)
 
-Video 8 - The agent loop
+Video 9 - Keeping agents safe
 
-Cap the loop with max_steps. Route tools with a dict, not a hard-coded function.
+If a tool raises, catch it and send the error text back as the tool message. Do not kill the notebook.
 
-Read the diagram first, then the note. Extra files in `days/2026-12-30/` are more ways to look at this same lesson (7 drills), each with its own diagram. Tomorrow moves to the next chunk.
+Read the diagram first, then the note. No extra drills today. Tomorrow moves to the next chunk.

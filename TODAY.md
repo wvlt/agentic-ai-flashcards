@@ -1,13 +1,13 @@
-# Today (2026-12-31)
+# Today (2027-01-01)
 
-**Learn** · lesson 20 of 29
+**Learn** · lesson 21 of 29
 
-![Errors as results](days/2026-12-31/01-core.svg)
+![Repeats, budgets, and writes](days/2027-01-01/01-core.svg)
 
-[Errors as results](days/2026-12-31/01-core.md)
+[Repeats, budgets, and writes](days/2027-01-01/01-core.md)
 
 Video 9 - Keeping agents safe
 
-If a tool raises, catch it and send the error text back as the tool message. Do not kill the notebook.
+Stop on repeated identical tool calls, on a token budget, and before a write tool runs without approval.
 
-Read the diagram first, then the note. No extra drills today. Tomorrow moves to the next chunk.
+Read the diagram first, then the note. Extra files in `days/2027-01-01/` are more ways to look at this same lesson (11 drills), each with its own diagram. Tomorrow moves to the next chunk.

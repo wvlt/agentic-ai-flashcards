@@ -1,13 +1,13 @@
-# Today (2027-01-01)
+# Today (2027-01-02)
 
-**Learn** · lesson 21 of 29
+**Learn** · lesson 22 of 29
 
-![Repeats, budgets, and writes](days/2027-01-01/01-core.svg)
+![A trace is a tree of spans](days/2027-01-02/01-core.svg)
 
-[Repeats, budgets, and writes](days/2027-01-01/01-core.md)
+[A trace is a tree of spans](days/2027-01-02/01-core.md)
 
-Video 9 - Keeping agents safe
+Video 10 - Seeing inside the agent
 
-Stop on repeated identical tool calls, on a token budget, and before a write tool runs without approval.
+A trace records one agent run. Spans are the nodes: AGENT, LLM, and TOOL, with inputs, outputs, and time.
 
-Read the diagram first, then the note. Extra files in `days/2027-01-01/` are more ways to look at this same lesson (11 drills), each with its own diagram. Tomorrow moves to the next chunk.
+Read the diagram first, then the note. Extra files in `days/2027-01-02/` are more ways to look at this same lesson (37 drills), each with its own diagram. Tomorrow moves to the next chunk.

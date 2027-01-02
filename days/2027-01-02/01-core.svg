@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect width="960" height="8" fill="#FF3621"/>
+  <text x="48" y="40" font-size="13" font-weight="bold" fill="#FF3621">Video 10  |  core</text>
+  <text x="912" y="40" text-anchor="end" font-size="13" fill="#6B7280">Seeing inside the agent</text>
+  <text x="48" y="78" text-anchor="start" font-size="28" fill="#111827" font-weight="bold">A trace is a tree of spans</text>
+  <rect x="340" y="168" width="280" height="72" rx="14" fill="#FFF1EE" stroke="#FF3621" stroke-width="2.5"/>
+<text x="480" y="212" text-anchor="middle" font-size="18" fill="#111827" font-weight="bold">AGENT</text>
+<rect x="36" y="330" width="164" height="96" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2.5"/>
+<text x="118" y="384" text-anchor="middle" font-size="14" fill="#111827" font-weight="bold">LLM</text>
+<line x1="480" y1="240" x2="118" y2="330" stroke="#9CA3AF" stroke-width="2"/>
+<rect x="216" y="330" width="164" height="96" rx="14" fill="#FFF1EE" stroke="#FF3621" stroke-width="2.5"/>
+<text x="298" y="384" text-anchor="middle" font-size="14" fill="#111827" font-weight="bold">TOOL</text>
+<line x1="480" y1="240" x2="298" y2="330" stroke="#9CA3AF" stroke-width="2"/>
+<rect x="396" y="330" width="164" height="96" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2.5"/>
+<text x="478" y="384" text-anchor="middle" font-size="14" fill="#111827" font-weight="bold">LLM</text>
+<line x1="480" y1="240" x2="478" y2="330" stroke="#9CA3AF" stroke-width="2"/>
+<rect x="576" y="330" width="164" height="96" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="658" y="384" text-anchor="middle" font-size="14" fill="#111827" font-weight="bold">TOOL</text>
+<line x1="480" y1="240" x2="658" y2="330" stroke="#9CA3AF" stroke-width="2"/>
+<rect x="756" y="330" width="164" height="96" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.5"/>
+<text x="838" y="384" text-anchor="middle" font-size="14" fill="#111827" font-weight="bold">LLM</text>
+<line x1="480" y1="240" x2="838" y2="330" stroke="#9CA3AF" stroke-width="2"/>
+  <line x1="48" y1="470" x2="912" y2="470" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="480" y="492" text-anchor="middle" font-size="14" fill="#374151">A trace records one agent run. Spans are the nodes: AGENT, LLM, and TOOL, with inputs,</text>
+<text x="480" y="510" text-anchor="middle" font-size="14" fill="#374151">outputs, and time.</text>
+</svg>
